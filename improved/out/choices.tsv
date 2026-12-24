@@ -1,0 +1,40 @@
+choice	what was decided	basis
+main output	Figure 2: 100 times the log change in full-time equivalent employment, ten occupation groups, four periods, 40 values	fixed before the build
+target	The 40 plotting points in the author's package (occ10-growth-plotting-points). The figure prints no value	package
+match rule, project band	Each value turned into its ratio of end to start employment: ours within 4 percent of the author's, and the same sign	rule of the census
+match rule, tight (decides)	All 40 values within 1 log point of the author's, and the same sign wherever the author's value is above 1 log point in size	fixed before the build: the 4 percent band alone would pass 'no change' for about 10 bars
+printed shares	Second check, does not decide: the four middle groups at 60, 49 and 46 percent in 1979, 2007 and 2012. Passes when all three round to the printed whole number under one and the same denominator. Both denominators are reported	fixed before the build
+which share denominator the paper means	Not stated. Reading placed first: without agriculture, because the ten groups are described as all nonagricultural employment. Both are shown	paper, page 13 and 14
+agriculture	At most 2.2 percent of employment in every year at one decimal. Only pass or fail is made public	paper, note of Figure 2
+level rule	All 40 values pass the tight rule: level 7 (raw public data). Any value fails: level 5. The use of the author's six crosswalks is named in the marks	scale of the census
+crosswalks	The author's six published files, unchanged	fixed before the build
+extract	IPUMS USA, 1980 5%, 1990 5%, 2000 5%, 2006-2008 ACS 3-year, 2012 ACS; all persons, no case selection, downloaded 21 November 2026. The author's extract is from 2015 or before	readme of the package
+weights of 2006-2008	PERWT of the 3-year file as delivered. It is already scaled to one population (its sum is 301 million), so nothing is divided by 3	format check
+Stata: missing values in the keep lines	A missing value is larger than any number, so it passes '> 0', '> 499' and '!= 29' and fails 'age <= 64'. Coded that way. The extract has no blank in these variables, so it changes nothing	Stata rule
+Stata: storage of the labor supply weight	'gen' stores a float: the product is computed in double, rounded to a float, then added in double. Coded that way	Stata rule
+Stata: weeks for the ACS samples	The six typed means are held as floats because 'gen wkswork1 = .' makes a float. Coded that way	Stata rule
+Stata: merge with keep(1 3)	People whose occupation code has no crosswalk line stay, with a missing occupation; the code then stops if one of them works. Coded as a stop	Stata rule
+Stata: merge with assert(3)	Stops when an occupation in the data has no group, and when a crosswalk line has no worker in any year. Coded as a stop on both	Stata rule
+Stata: fillin and log	fillin makes the missing year by occupation cells, set to 0; log is the natural logarithm	Stata rule
+employment weight	PERWT x (UHRSWORK/35) x (weeks/50); hours are used as coded, up to 99, with no cap at 35	author's code, line 115
+weeks means of the 2000 sample	Recomputed as a check on the 2000 sample, for all persons and for the cleaned sample. Pass when one of the two agrees within 1 percent on all six. The typed means of the author are used, never ours	comment in the author's code
+wrong version: no_hours_weights	Workers counted with PERWT alone. Should fail the tight rule	
+wrong version: no_weeks_weights	PERWT x hours/35, no weeks. Should fail	
+wrong version: no_person_weights	Hours and weeks without PERWT. Should fail	
+wrong version: all_ages	Age 16 and above, no upper limit. Should fail	
+wrong version: wrong_crosswalk_1990	The 1980 crosswalk on the 1990 codes. Should fail	
+wrong version: wrong_crosswalk_2012	The 2006-2008 crosswalk on the 2012 codes. Should fail	
+wrong version: only_2008_of_the_pool	2008 rows only, in place of 2006-2008, for the shares of the period (weights sum to a third). Should fail	
+wrong version: agriculture_in_operators	Agriculture added to Operators/Laborers. (Left as an eleventh group it cannot change the 40 values, only the shares.) Should fail	
+wrong version: no_change_at_all	Zero for all 40. Should fail	
+weak version: institutions_kept	People in institutions kept. Few of them work: this one may pass and is listed for its size	
+weak version: unpaid_family_kept	Unpaid family workers kept. Few: this one may pass and is listed for its size	
+after the result	Nothing is changed after the first run on the real file. A miss is recorded as a miss	
+Figures 4 and 5: rule (second tier, frozen later, see frozen_at.txt)	500 smoothed values per figure (five spans, 100 percentiles). Pass when all are within 1 log point (Figure 4) or 0.01 percentage points of employment (Figure 5) of the author's plotting points. They do not decide the level	about 4 percent of the height of each figure's axis
+Figures 4 and 5: bandwidth	0.75, as in the author's code. The note of the figure says 0.8, which is run as a wrong version	author's code
+Figures 4 and 5: smoother	Stata's lowess as its manual describes it: running lines, tricube weights, floor((N x bandwidth - 0.5)/2) neighbours on each side, cut at the ends	Stata manual, written from memory, not opened
+Figures 4 and 5: wrong versions	bandwidth 0.8; no smoothing; wages of all workers in place of full-time full-year workers	
+display changes after the first run	The weeks means moved to the private folder. Gaps are printed in scientific notation. The table of wrong versions shows how many values agree at two decimals and no longer shows shares. No calculation changed; the counts by occupation are the same byte for byte	data terms
+only_2008_of_the_pool, weights tripled	Added after the result was seen. The version as named fails mostly through its scale; with the weights tripled 24 of 40 pass the tight rule, largest gap 5.1 log points	check of the check
+second check, display only	Rows left out as unpaid family workers and as military are counted together in row-counts.tsv; the codes without a worker moved to the private folder; the gap of the version agriculture_in_operators is not shown. Each could have given a count or share of one occupation group. No calculation changed	data terms
+second check, wording	The note of Figure 2 gives employment as full-time equivalent workers. It does not say which occupations it counts as agricultural. The check on 2.2 percent stays as fixed: first year fails, on the measure of Figure 2 and the ten-group crosswalk	paper, page 13

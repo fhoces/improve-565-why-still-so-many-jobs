@@ -1,0 +1,6 @@
+values within 4 percent with the same sign: 40 of 40
+values that pass the tight rule: 40 of 40
+largest gap: 1.6e-06 log points
+mean absolute gap: 2.7e-07 log points
+values equal to the author's at one decimal: 40 of 40
+Figure 2 by the tight rule: MATCH

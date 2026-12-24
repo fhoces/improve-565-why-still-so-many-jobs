@@ -1,0 +1,6 @@
+year	printed	without agriculture in the denominator	with agriculture in the denominator
+1980	60	60.1	does not round to print
+2007	49	48.7	does not round to print
+2012	46	45.7	does not round to print
+all three round to the printed number		pass	FAIL
+agriculture no more than 2.2 percent in every year		FAIL	

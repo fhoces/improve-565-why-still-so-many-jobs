@@ -1,0 +1,10 @@
+check	result	largest gap	verdict
+workers with a wage income code of 999998 or 999999, all samples	0		
+occupations ranked	330		
+Figure 5, author's code: values within 0.01 of the author's	500 of 500	7.85e-08	pass
+Figure 4, author's code: values within 1.0 of the author's	500 of 500	0.00107	pass
+Figure 5, bandwidth 0.8: values within 0.01 of the author's	491 of 500	0.0126	FAIL
+Figure 4, bandwidth 0.8: values within 1.0 of the author's	500 of 500	0.994	pass
+Figure 5, no smoothing: values within 0.01 of the author's	37 of 500	1.73	FAIL
+Figure 4, no smoothing: values within 1.0 of the author's	87 of 500	120	FAIL
+Figure 4, all workers in place of full-time full-year: values within 1.0 of the author's	154 of 500	9.16	FAIL

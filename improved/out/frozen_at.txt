@@ -1,0 +1,32 @@
+Frozen: 2026-12-23 17:59:10 PST
+Already seen at that time: the author's 40 plotting points, the three printed shares and the 2.2 percent; the format checks of the extract (rows, sums of weights by sample, ranges and codes of each variable, occupation codes present without a crosswalk line). Tests on made-up data.
+Not seen: any count, share or change by occupation from the extract; the weeks means of the 2000 sample.
+sha256 at that time:
+fff11498eb5772d1a37a3c630259059fb6927b3c87cb8ab3cb823bcd676c725d  code/01_format_checks.py
+7a2a7a2538b2a7f71df7ed62581672a4b2cb384bc68eddcc62a9cc103c320806  code/02_census_reader.py
+c6635aa21ceaec7461293de74958cc803fa8b0400e7d2fc73642316678b55bdc  code/03_occ10_growth.py
+e273453180a3bbc3f6b536fe906e48835673013c2e571bec2535783bd70d69c6  code/extract.py
+b58700b6025a5b43d631830877089cf8e27569781a736a635750da762be86f7f  test/test_all.py
+dc519f44e9f435c39d417d409d3fbcc299535cf6fe717144b34b5ae5de970fab  out/choices.tsv
+
+Second tier (Figures 4 and 5) frozen: 2026-12-23 18:03:33 PST
+Already seen: all results of Figure 2, the ranges of the author's plotting points of Figures 4 and 5. Not seen: any wage or percentile value from the extract.
+10ad46114eff004f38b90810dd2773223ce2f7944340e0b68c171624c27bb5b7  code/04_occ_percentiles.py
+35b18d25424f7b6f3f38a22b9373b9bcdc36e23ff53c3a0f7a3afc31d3bb9d46  test/test_percentiles.py
+8f8dca30709d38d4aacc025b266fc11d8b226261418cd4aec91d3d0e34557181  out/choices.tsv
+
+After both runs, 2026-12-23 18:06 PST: display changes only in 02_census_reader.py and 03_occ10_growth.py (last line of choices.tsv). The counts by occupation of the first run and of the rerun are the same byte for byte.
+fff11498eb5772d1a37a3c630259059fb6927b3c87cb8ab3cb823bcd676c725d  code/01_format_checks.py
+9df2aa1e12cbab28ed3f48c3cd96d5fdba5c678b9612e8ea7fd0e160b6d0c5cf  code/02_census_reader.py
+ad57b4b0aa17b5278e5a2043e9141f5c2b00cc65e5b675f30e5cf1ba71a390b6  code/03_occ10_growth.py
+10ad46114eff004f38b90810dd2773223ce2f7944340e0b68c171624c27bb5b7  code/04_occ_percentiles.py
+e273453180a3bbc3f6b536fe906e48835673013c2e571bec2535783bd70d69c6  code/extract.py
+
+Second check by another agent, 2026-12-23: display changes only in 01, 02 and 03 (last lines of choices.tsv), and two tests added. The 40 values and the counts by occupation are the same byte for byte.
+f4938939180d02d543ca2ef60d767b767ca3bff3e44f6b3bdec7f762c1bdaf27  code/01_format_checks.py
+56f7804a801dc36bf52b3380c03fd6e9c9dab1d215df05ad4a5e82ada354a27c  code/02_census_reader.py
+b914c124e5af1842bda188db286f471561d046f8fd44016c4544d976d28e0b5d  code/03_occ10_growth.py
+10ad46114eff004f38b90810dd2773223ce2f7944340e0b68c171624c27bb5b7  code/04_occ_percentiles.py
+332bcaa6794b170a5b2eac3dfda90f66e87a5555c585f204b42112103a5bd043  code/extract.py
+8be9b3a4e29d751f07b5b624800087c6b157b2f7eccb991298866312538d0a56  test/test_all.py
+In this copy the last column of choices.tsv is reworded for outside readers, so its hash differs. The decisions are the same.

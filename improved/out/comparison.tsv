@@ -1,0 +1,41 @@
+occupation group	period	ours	gap to the author in log points	ratio	within 4 percent, same sign	tight rule
+Personal Care	1980_1990	22.8206	-2.6e-07	1.00000	pass	pass
+Personal Care	1990_2000	36.1470	-7.1e-07	1.00000	pass	pass
+Personal Care	2000_2007	20.6225	-2.2e-07	1.00000	pass	pass
+Personal Care	2007_2012	10.0924	+5.9e-08	1.00000	pass	pass
+Food/Cleaning Service	1980_1990	26.1390	-8.2e-07	1.00000	pass	pass
+Food/Cleaning Service	1990_2000	19.5796	+1.9e-07	1.00000	pass	pass
+Food/Cleaning Service	2000_2007	20.4197	-1.4e-07	1.00000	pass	pass
+Food/Cleaning Service	2007_2012	3.7964	-9.4e-08	1.00000	pass	pass
+Protective Service	1980_1990	32.7941	+4.7e-07	1.00000	pass	pass
+Protective Service	1990_2000	25.9739	-2.2e-07	1.00000	pass	pass
+Protective Service	2000_2007	13.9442	-3.3e-07	1.00000	pass	pass
+Protective Service	2007_2012	2.2419	-1.1e-07	1.00000	pass	pass
+Operators/Laborers	1980_1990	-1.6334	-6.2e-09	1.00000	pass	pass
+Operators/Laborers	1990_2000	1.7261	-5.3e-08	1.00000	pass	pass
+Operators/Laborers	2000_2007	-0.8558	+2.6e-08	1.00000	pass	pass
+Operators/Laborers	2007_2012	-8.9679	-8.7e-08	1.00000	pass	pass
+Production	1980_1990	3.6610	+4.5e-08	1.00000	pass	pass
+Production	1990_2000	19.4383	-3.6e-07	1.00000	pass	pass
+Production	2000_2007	-1.9757	+2.9e-09	1.00000	pass	pass
+Production	2007_2012	-15.4114	+4.1e-07	1.00000	pass	pass
+Office/Admin	1980_1990	16.4876	-5.1e-07	1.00000	pass	pass
+Office/Admin	1990_2000	11.1387	+1.1e-07	1.00000	pass	pass
+Office/Admin	2000_2007	-0.3596	-6.4e-09	1.00000	pass	pass
+Office/Admin	2007_2012	-5.3547	-1.2e-07	1.00000	pass	pass
+Sales	1980_1990	39.1216	+1.6e-06	1.00000	pass	pass
+Sales	1990_2000	10.6293	-4.5e-07	1.00000	pass	pass
+Sales	2000_2007	8.8843	+3.6e-07	1.00000	pass	pass
+Sales	2007_2012	-7.7389	+1.3e-07	1.00000	pass	pass
+Technicians	1980_1990	39.0462	+1.3e-07	1.00000	pass	pass
+Technicians	1990_2000	15.1522	-3.3e-07	1.00000	pass	pass
+Technicians	2000_2007	5.7739	-5.0e-08	1.00000	pass	pass
+Technicians	2007_2012	2.0174	+6.6e-08	1.00000	pass	pass
+Professionals	1980_1990	34.5056	-1.1e-06	1.00000	pass	pass
+Professionals	1990_2000	27.6396	+6.2e-08	1.00000	pass	pass
+Professionals	2000_2007	11.2212	-1.6e-07	1.00000	pass	pass
+Professionals	2007_2012	5.7253	+2.0e-07	1.00000	pass	pass
+Managers	1980_1990	33.3977	+3.9e-07	1.00000	pass	pass
+Managers	1990_2000	22.3617	+1.9e-07	1.00000	pass	pass
+Managers	2000_2007	10.7102	+8.3e-08	1.00000	pass	pass
+Managers	2007_2012	-2.4394	-3.1e-08	1.00000	pass	pass
