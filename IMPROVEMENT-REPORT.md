@@ -5,8 +5,8 @@
 | Study | Why Are There Still So Many Jobs? The History and Future of Workplace Automation |
 | Authors | David H. Autor, 2015 |
 | Version used | Journal of Economic Perspectives 29(3), pages 3 to 30, https://doi.org/10.1257/jep.29.3.3, with the replication package openICPSR 113956, version V1 |
-| Census score before | 4 of 7: licensed software, needs Stata |
-| Census score after | 7 of 7: runs from raw public data and matches. Mark: code translated to Python; the author's six occupation crosswalks used as published |
+| Census score before | 3 of 6: licensed software, needs Stata |
+| Census score after | 6 of 6: runs from raw public data and matches. Mark: code translated to Python; the author's six occupation crosswalks used as published |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 4.04 dollars at API list prices: 1.94 for the searches, the code and its checks and 2.10 for the second check and this repository |
